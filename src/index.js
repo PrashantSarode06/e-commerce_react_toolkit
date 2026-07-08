@@ -3,12 +3,22 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import MainLayout from './layout/mainLayout';
+import Home from './pages/home/Home';
+import Cart from './pages/cart/cart';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+     <BrowserRouter>
+     <App />
+     {/* <Routes>
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<Home />} />
+        <Route path="/cart" element={<Cart />} />
+      </Route>
+    </Routes> */}
+    </BrowserRouter>
 );
 
 // If you want to start measuring performance in your app, pass a function
